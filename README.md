@@ -3,6 +3,9 @@
 ## Authors
 Caleb Smith and Benjamin Tran
 
+## Problems
+A weird issue of the work loop had to move it to Collatz instead of Main. It would just create and join threads.
+
 ## Compilation
 Compile using:
 
