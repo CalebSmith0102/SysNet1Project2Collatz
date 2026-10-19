@@ -41,10 +41,6 @@ Remove the compiled program using:
 
     make clean
 
-## Problems Encountered
-[Describe any significant problems and how they were resolved.
-If there were none, replace this text with:
-"No significant problems were encountered."]
 
 ## Files
 - mt-collatz.cpp: source code
