@@ -32,7 +32,21 @@ Example with locks:
 Example without locks:
 
     ./mt-collatz 1000000 4 -nolock
+## Running the Experiments
 
+Use N = 1,000,000 
+1–8 threads, running each thread count 10 times.
+
+### With Locks
+
+```bash
+for t in {1..8}; do for run in {1..10}; do ./mt-collatz 1000000 "$t" > /dev/null; done; done 2> timing-lock.csv
+```
+
+### Without Locks 
+```bash
+for t in {1..8}; do for run in {1..10}; do ./mt-collatz 1000000 "$t" -nolock > /dev/null; done; done 2> timing-nolock.csv
+```
 ## Output
 
 To save outputs:
