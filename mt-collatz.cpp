@@ -1,3 +1,12 @@
+/**
+ * This program calculates the Collatz runtimes for numbers from 1 to N using T threads.
+ * 
+ * @author Caleb Smith
+ * @author Benjamin Tran
+ * @date 10/20/2026
+ * @info Course COP4634
+ */
+
 #include <thread>
 #include <iostream>
 #include <vector>
@@ -14,6 +23,9 @@ bool useLocks = true;
 std::mutex counterLock;
 std::mutex histogramLock;
 
+/**
+ * Thread function that calculates the Collatz sequence for numbers from 1 to N
+ */
 void Collatz(){
     // Implementation for Collatz sequence calculation
     while(true){
